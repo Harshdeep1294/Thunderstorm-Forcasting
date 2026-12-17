@@ -1,0 +1,656 @@
+{
+  "experiment": "Model v2 \u2014 Persistence, Event-Level Evaluation & Block-Bootstrap CIs",
+  "dataset": "data\\processed\\ghcnh_psv_2020_2026_hourly.csv",
+  "horizon_h": 1,
+  "n_features": 50,
+  "test_split": {
+    "start": "2025-01-01 01:00:00",
+    "end": "2026-10-18 08:00:00",
+    "n_rows": 12224,
+    "n_positive_hours": 199,
+    "n_true_storm_events": 67,
+    "n_bootstrap_blocks": 625
+  },
+  "definitions": {
+    "positive_hit_meaning": "A positive hit means correctly predicting thunder occurrence in the next hour (t+1h), where labels are derived from METAR present_weather TS* codes and are not yet independently validated against IMD or lightning network data.",
+    "bootstrap_ci": "Event-preserving calendar-day block bootstrap (1000 replicates, 95% CI, seed=42, 625 blocks)."
+  },
+  "results": {
+    "persistence": {
+      "hour_level": {
+        "precision": 0.665,
+        "recall": 0.6583,
+        "f1": 0.6616,
+        "pr_auc": null,
+        "false_alarms": 66,
+        "missed_events": 68,
+        "true_positives": 131,
+        "true_negatives": 11959,
+        "n_positive": 199,
+        "n_negative": 12025
+      },
+      "event_level_strict": {
+        "n_events": 67,
+        "event_hits": 45,
+        "event_misses": 22,
+        "event_recall": 0.6716,
+        "onset_hits": 3,
+        "onset_hit_rate": 0.0448,
+        "n_alarm_episodes": 65,
+        "matched_alarm_episodes": 45,
+        "false_alarm_episodes": 20,
+        "event_precision": 0.6923,
+        "event_f1": 0.6818,
+        "mean_detection_offset_hours": 0.96,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 0
+      },
+      "event_level_lead2h": {
+        "n_events": 67,
+        "event_hits": 45,
+        "event_misses": 22,
+        "event_recall": 0.6716,
+        "onset_hits": 3,
+        "onset_hit_rate": 0.0448,
+        "n_alarm_episodes": 65,
+        "matched_alarm_episodes": 45,
+        "false_alarm_episodes": 20,
+        "event_precision": 0.6923,
+        "event_f1": 0.6818,
+        "mean_detection_offset_hours": 0.96,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 2
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "point": 0.665,
+          "ci_low": 0.5977,
+          "ci_high": 0.7168,
+          "std": 0.0291,
+          "n_valid_draws": 1000
+        },
+        "recall": {
+          "point": 0.6583,
+          "ci_low": 0.5923,
+          "ci_high": 0.7067,
+          "std": 0.0283,
+          "n_valid_draws": 1000
+        },
+        "f1": {
+          "point": 0.6616,
+          "ci_low": 0.5942,
+          "ci_high": 0.7098,
+          "std": 0.0279,
+          "n_valid_draws": 1000
+        },
+        "pr_auc": {
+          "point": null,
+          "ci_low": null,
+          "ci_high": null,
+          "std": null,
+          "n_valid_draws": 0
+        },
+        "event_precision": {
+          "point": 0.6923,
+          "ci_low": 0.5493,
+          "ci_high": 0.7657,
+          "std": 0.0584,
+          "n_valid_draws": 1000
+        },
+        "event_recall": {
+          "point": 0.6716,
+          "ci_low": 0.5576,
+          "ci_high": 0.7763,
+          "std": 0.0589,
+          "n_valid_draws": 1000
+        },
+        "event_f1": {
+          "point": 0.6818,
+          "ci_low": 0.5564,
+          "ci_high": 0.7679,
+          "std": 0.0566,
+          "n_valid_draws": 1000
+        },
+        "onset_hit_rate": {
+          "point": 0.0448,
+          "ci_low": 0.0,
+          "ci_high": 0.1023,
+          "std": 0.0258,
+          "n_valid_draws": 1000
+        }
+      }
+    },
+    "logistic_regression": {
+      "hour_level": {
+        "precision": 0.6627,
+        "recall": 0.5528,
+        "f1": 0.6027,
+        "pr_auc": 0.5319,
+        "false_alarms": 56,
+        "missed_events": 89,
+        "true_positives": 110,
+        "true_negatives": 11969,
+        "n_positive": 199,
+        "n_negative": 12025
+      },
+      "event_level_strict": {
+        "n_events": 67,
+        "event_hits": 41,
+        "event_misses": 26,
+        "event_recall": 0.6119,
+        "onset_hits": 3,
+        "onset_hit_rate": 0.0448,
+        "n_alarm_episodes": 63,
+        "matched_alarm_episodes": 42,
+        "false_alarm_episodes": 21,
+        "event_precision": 0.6667,
+        "event_f1": 0.6381,
+        "mean_detection_offset_hours": 0.98,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 0
+      },
+      "event_level_lead2h": {
+        "n_events": 67,
+        "event_hits": 41,
+        "event_misses": 26,
+        "event_recall": 0.6119,
+        "onset_hits": 3,
+        "onset_hit_rate": 0.0448,
+        "n_alarm_episodes": 63,
+        "matched_alarm_episodes": 42,
+        "false_alarm_episodes": 21,
+        "event_precision": 0.6667,
+        "event_f1": 0.6381,
+        "mean_detection_offset_hours": 0.98,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 2
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "point": 0.6627,
+          "ci_low": 0.5789,
+          "ci_high": 0.7243,
+          "std": 0.0362,
+          "n_valid_draws": 1000
+        },
+        "recall": {
+          "point": 0.5528,
+          "ci_low": 0.4875,
+          "ci_high": 0.6094,
+          "std": 0.0327,
+          "n_valid_draws": 1000
+        },
+        "f1": {
+          "point": 0.6027,
+          "ci_low": 0.5338,
+          "ci_high": 0.6553,
+          "std": 0.0314,
+          "n_valid_draws": 1000
+        },
+        "pr_auc": {
+          "point": 0.5319,
+          "ci_low": 0.439,
+          "ci_high": 0.6124,
+          "std": 0.0427,
+          "n_valid_draws": 1000
+        },
+        "event_precision": {
+          "point": 0.6667,
+          "ci_low": 0.5172,
+          "ci_high": 0.746,
+          "std": 0.0611,
+          "n_valid_draws": 1000
+        },
+        "event_recall": {
+          "point": 0.6119,
+          "ci_low": 0.4906,
+          "ci_high": 0.7216,
+          "std": 0.0597,
+          "n_valid_draws": 1000
+        },
+        "event_f1": {
+          "point": 0.6381,
+          "ci_low": 0.5,
+          "ci_high": 0.7263,
+          "std": 0.0579,
+          "n_valid_draws": 1000
+        },
+        "onset_hit_rate": {
+          "point": 0.0448,
+          "ci_low": 0.0,
+          "ci_high": 0.1023,
+          "std": 0.0258,
+          "n_valid_draws": 1000
+        }
+      }
+    },
+    "random_forest": {
+      "hour_level": {
+        "precision": 0.665,
+        "recall": 0.6583,
+        "f1": 0.6616,
+        "pr_auc": 0.5431,
+        "false_alarms": 66,
+        "missed_events": 68,
+        "true_positives": 131,
+        "true_negatives": 11959,
+        "n_positive": 199,
+        "n_negative": 12025
+      },
+      "event_level_strict": {
+        "n_events": 67,
+        "event_hits": 45,
+        "event_misses": 22,
+        "event_recall": 0.6716,
+        "onset_hits": 3,
+        "onset_hit_rate": 0.0448,
+        "n_alarm_episodes": 65,
+        "matched_alarm_episodes": 45,
+        "false_alarm_episodes": 20,
+        "event_precision": 0.6923,
+        "event_f1": 0.6818,
+        "mean_detection_offset_hours": 0.96,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 0
+      },
+      "event_level_lead2h": {
+        "n_events": 67,
+        "event_hits": 45,
+        "event_misses": 22,
+        "event_recall": 0.6716,
+        "onset_hits": 3,
+        "onset_hit_rate": 0.0448,
+        "n_alarm_episodes": 65,
+        "matched_alarm_episodes": 45,
+        "false_alarm_episodes": 20,
+        "event_precision": 0.6923,
+        "event_f1": 0.6818,
+        "mean_detection_offset_hours": 0.96,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 2
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "point": 0.665,
+          "ci_low": 0.5977,
+          "ci_high": 0.7168,
+          "std": 0.0291,
+          "n_valid_draws": 1000
+        },
+        "recall": {
+          "point": 0.6583,
+          "ci_low": 0.5923,
+          "ci_high": 0.7067,
+          "std": 0.0283,
+          "n_valid_draws": 1000
+        },
+        "f1": {
+          "point": 0.6616,
+          "ci_low": 0.5942,
+          "ci_high": 0.7098,
+          "std": 0.0279,
+          "n_valid_draws": 1000
+        },
+        "pr_auc": {
+          "point": 0.5431,
+          "ci_low": 0.428,
+          "ci_high": 0.6422,
+          "std": 0.0524,
+          "n_valid_draws": 1000
+        },
+        "event_precision": {
+          "point": 0.6923,
+          "ci_low": 0.5493,
+          "ci_high": 0.7657,
+          "std": 0.0584,
+          "n_valid_draws": 1000
+        },
+        "event_recall": {
+          "point": 0.6716,
+          "ci_low": 0.5576,
+          "ci_high": 0.7763,
+          "std": 0.0589,
+          "n_valid_draws": 1000
+        },
+        "event_f1": {
+          "point": 0.6818,
+          "ci_low": 0.5564,
+          "ci_high": 0.7679,
+          "std": 0.0566,
+          "n_valid_draws": 1000
+        },
+        "onset_hit_rate": {
+          "point": 0.0448,
+          "ci_low": 0.0,
+          "ci_high": 0.1023,
+          "std": 0.0258,
+          "n_valid_draws": 1000
+        }
+      }
+    },
+    "svm_linear": {
+      "hour_level": {
+        "precision": 0.6407,
+        "recall": 0.5377,
+        "f1": 0.5847,
+        "pr_auc": 0.5223,
+        "false_alarms": 60,
+        "missed_events": 92,
+        "true_positives": 107,
+        "true_negatives": 11965,
+        "n_positive": 199,
+        "n_negative": 12025
+      },
+      "event_level_strict": {
+        "n_events": 67,
+        "event_hits": 39,
+        "event_misses": 28,
+        "event_recall": 0.5821,
+        "onset_hits": 4,
+        "onset_hit_rate": 0.0597,
+        "n_alarm_episodes": 63,
+        "matched_alarm_episodes": 40,
+        "false_alarm_episodes": 23,
+        "event_precision": 0.6349,
+        "event_f1": 0.6074,
+        "mean_detection_offset_hours": 1.13,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 0
+      },
+      "event_level_lead2h": {
+        "n_events": 67,
+        "event_hits": 39,
+        "event_misses": 28,
+        "event_recall": 0.5821,
+        "onset_hits": 4,
+        "onset_hit_rate": 0.0597,
+        "n_alarm_episodes": 63,
+        "matched_alarm_episodes": 40,
+        "false_alarm_episodes": 23,
+        "event_precision": 0.6349,
+        "event_f1": 0.6074,
+        "mean_detection_offset_hours": 1.05,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 2
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "point": 0.6407,
+          "ci_low": 0.549,
+          "ci_high": 0.713,
+          "std": 0.0413,
+          "n_valid_draws": 1000
+        },
+        "recall": {
+          "point": 0.5377,
+          "ci_low": 0.4551,
+          "ci_high": 0.6064,
+          "std": 0.0395,
+          "n_valid_draws": 1000
+        },
+        "f1": {
+          "point": 0.5847,
+          "ci_low": 0.5032,
+          "ci_high": 0.6482,
+          "std": 0.0376,
+          "n_valid_draws": 1000
+        },
+        "pr_auc": {
+          "point": 0.5223,
+          "ci_low": 0.4315,
+          "ci_high": 0.6011,
+          "std": 0.0435,
+          "n_valid_draws": 1000
+        },
+        "event_precision": {
+          "point": 0.6349,
+          "ci_low": 0.4848,
+          "ci_high": 0.7302,
+          "std": 0.0622,
+          "n_valid_draws": 1000
+        },
+        "event_recall": {
+          "point": 0.5821,
+          "ci_low": 0.4629,
+          "ci_high": 0.6949,
+          "std": 0.0585,
+          "n_valid_draws": 1000
+        },
+        "event_f1": {
+          "point": 0.6074,
+          "ci_low": 0.4773,
+          "ci_high": 0.7047,
+          "std": 0.0574,
+          "n_valid_draws": 1000
+        },
+        "onset_hit_rate": {
+          "point": 0.0597,
+          "ci_low": 0.013,
+          "ci_high": 0.1268,
+          "std": 0.0294,
+          "n_valid_draws": 1000
+        }
+      }
+    },
+    "xgboost": {
+      "hour_level": {
+        "precision": 0.6522,
+        "recall": 0.5276,
+        "f1": 0.5833,
+        "pr_auc": 0.5216,
+        "false_alarms": 56,
+        "missed_events": 94,
+        "true_positives": 105,
+        "true_negatives": 11969,
+        "n_positive": 199,
+        "n_negative": 12025
+      },
+      "event_level_strict": {
+        "n_events": 67,
+        "event_hits": 42,
+        "event_misses": 25,
+        "event_recall": 0.6269,
+        "onset_hits": 2,
+        "onset_hit_rate": 0.0299,
+        "n_alarm_episodes": 62,
+        "matched_alarm_episodes": 42,
+        "false_alarm_episodes": 20,
+        "event_precision": 0.6774,
+        "event_f1": 0.6512,
+        "mean_detection_offset_hours": 1.19,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 0
+      },
+      "event_level_lead2h": {
+        "n_events": 67,
+        "event_hits": 42,
+        "event_misses": 25,
+        "event_recall": 0.6269,
+        "onset_hits": 2,
+        "onset_hit_rate": 0.0299,
+        "n_alarm_episodes": 62,
+        "matched_alarm_episodes": 42,
+        "false_alarm_episodes": 20,
+        "event_precision": 0.6774,
+        "event_f1": 0.6512,
+        "mean_detection_offset_hours": 1.19,
+        "median_detection_offset_hours": 1.0,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 2
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "point": 0.6522,
+          "ci_low": 0.5683,
+          "ci_high": 0.7167,
+          "std": 0.0363,
+          "n_valid_draws": 1000
+        },
+        "recall": {
+          "point": 0.5276,
+          "ci_low": 0.4563,
+          "ci_high": 0.5845,
+          "std": 0.0316,
+          "n_valid_draws": 1000
+        },
+        "f1": {
+          "point": 0.5833,
+          "ci_low": 0.5128,
+          "ci_high": 0.6384,
+          "std": 0.0312,
+          "n_valid_draws": 1000
+        },
+        "pr_auc": {
+          "point": 0.5216,
+          "ci_low": 0.4119,
+          "ci_high": 0.6145,
+          "std": 0.0493,
+          "n_valid_draws": 1000
+        },
+        "event_precision": {
+          "point": 0.6774,
+          "ci_low": 0.5322,
+          "ci_high": 0.7529,
+          "std": 0.0593,
+          "n_valid_draws": 1000
+        },
+        "event_recall": {
+          "point": 0.6269,
+          "ci_low": 0.5156,
+          "ci_high": 0.7353,
+          "std": 0.0577,
+          "n_valid_draws": 1000
+        },
+        "event_f1": {
+          "point": 0.6512,
+          "ci_low": 0.529,
+          "ci_high": 0.7347,
+          "std": 0.0554,
+          "n_valid_draws": 1000
+        },
+        "onset_hit_rate": {
+          "point": 0.0299,
+          "ci_low": 0.0,
+          "ci_high": 0.0769,
+          "std": 0.0213,
+          "n_valid_draws": 1000
+        }
+      }
+    },
+    "naive_all_negative": {
+      "hour_level": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.0163,
+        "false_alarms": 0,
+        "missed_events": 199,
+        "true_positives": 0,
+        "true_negatives": 12025,
+        "n_positive": 199,
+        "n_negative": 12025
+      },
+      "event_level_strict": {
+        "n_events": 67,
+        "event_hits": 0,
+        "event_misses": 67,
+        "event_recall": 0.0,
+        "onset_hits": 0,
+        "onset_hit_rate": 0.0,
+        "n_alarm_episodes": 0,
+        "matched_alarm_episodes": 0,
+        "false_alarm_episodes": 0,
+        "event_precision": 0.0,
+        "event_f1": 0.0,
+        "mean_detection_offset_hours": null,
+        "median_detection_offset_hours": null,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 0
+      },
+      "event_level_lead2h": {
+        "n_events": 67,
+        "event_hits": 0,
+        "event_misses": 67,
+        "event_recall": 0.0,
+        "onset_hits": 0,
+        "onset_hit_rate": 0.0,
+        "n_alarm_episodes": 0,
+        "matched_alarm_episodes": 0,
+        "false_alarm_episodes": 0,
+        "event_precision": 0.0,
+        "event_f1": 0.0,
+        "mean_detection_offset_hours": null,
+        "median_detection_offset_hours": null,
+        "quiet_hours": 3,
+        "lead_tolerance_h": 2
+      },
+      "bootstrap_95ci": {
+        "precision": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        },
+        "recall": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        },
+        "f1": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        },
+        "pr_auc": {
+          "point": 0.0163,
+          "ci_low": 0.0113,
+          "ci_high": 0.0216,
+          "std": 0.0026,
+          "n_valid_draws": 1000
+        },
+        "event_precision": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        },
+        "event_recall": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        },
+        "event_f1": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        },
+        "onset_hit_rate": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "std": 0.0,
+          "n_valid_draws": 1000
+        }
+      }
+    }
+  }
+}

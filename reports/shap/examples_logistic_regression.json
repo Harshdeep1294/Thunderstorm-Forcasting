@@ -1,0 +1,157 @@
+{
+  "model": "logistic_regression",
+  "model_version": "v2 (50 features: Option A + 4 issue-time thunder)",
+  "explainer_type": "LinearExplainer (LR)",
+  "examples": [
+    {
+      "example_type": "correct_hit",
+      "timestamp": "2025-05-05T19:00:00.000000",
+      "true_label": 1,
+      "predicted_label": 1,
+      "predicted_prob": 0.9999,
+      "threshold_used": 0.9738,
+      "top8_shap_contributions": [
+        {
+          "feature": "thunder_now",
+          "shap_value": 4.540708,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "temperature_c_chg1h",
+          "shap_value": 3.070108,
+          "feature_value": -8.0
+        },
+        {
+          "feature": "temperature_c_chg3h",
+          "shap_value": 1.474527,
+          "feature_value": -10.5
+        },
+        {
+          "feature": "humidity_pct_chg3h",
+          "shap_value": -1.32352,
+          "feature_value": 31.5
+        },
+        {
+          "feature": "hours_since_last_thunder",
+          "shap_value": 1.19052,
+          "feature_value": 0.0
+        },
+        {
+          "feature": "month_cos",
+          "shap_value": -0.860413,
+          "feature_value": -0.866
+        },
+        {
+          "feature": "hour_sin",
+          "shap_value": 0.658886,
+          "feature_value": -0.9659
+        },
+        {
+          "feature": "temperature_c_chg6h",
+          "shap_value": -0.645574,
+          "feature_value": -8.0
+        }
+      ]
+    },
+    {
+      "example_type": "false_alarm",
+      "timestamp": "2025-05-07T06:00:00.000000",
+      "true_label": 0,
+      "predicted_label": 1,
+      "predicted_prob": 0.9964,
+      "threshold_used": 0.9738,
+      "top8_shap_contributions": [
+        {
+          "feature": "thunder_now",
+          "shap_value": 4.540708,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "hours_since_last_thunder",
+          "shap_value": 1.19052,
+          "feature_value": 0.0
+        },
+        {
+          "feature": "thunder_lag3h",
+          "shap_value": 1.1163,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "month_cos",
+          "shap_value": -0.860413,
+          "feature_value": -0.866
+        },
+        {
+          "feature": "hour_sin",
+          "shap_value": -0.821703,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "month_sin",
+          "shap_value": 0.615954,
+          "feature_value": 0.5
+        },
+        {
+          "feature": "humidity_pct_chg3h",
+          "shap_value": -0.582271,
+          "feature_value": 12.5
+        },
+        {
+          "feature": "temperature_c_chg1h",
+          "shap_value": 0.565423,
+          "feature_value": -1.3
+        }
+      ]
+    },
+    {
+      "example_type": "missed_event",
+      "timestamp": "2025-05-05T18:00:00.000000",
+      "true_label": 1,
+      "predicted_label": 0,
+      "predicted_prob": 0.9087,
+      "threshold_used": 0.9738,
+      "top8_shap_contributions": [
+        {
+          "feature": "temperature_c_chg1h",
+          "shap_value": 1.948607,
+          "feature_value": -5.0
+        },
+        {
+          "feature": "wind_speed_kmh_chg3h",
+          "shap_value": 1.195153,
+          "feature_value": 34.02
+        },
+        {
+          "feature": "month_cos",
+          "shap_value": -0.860413,
+          "feature_value": -0.866
+        },
+        {
+          "feature": "hour_sin",
+          "shap_value": 0.684548,
+          "feature_value": -1.0
+        },
+        {
+          "feature": "pressure_hpa_chg6h",
+          "shap_value": 0.629362,
+          "feature_value": -4.5
+        },
+        {
+          "feature": "month_sin",
+          "shap_value": 0.615954,
+          "feature_value": 0.5
+        },
+        {
+          "feature": "wind_speed_kmh_chg1h",
+          "shap_value": -0.601163,
+          "feature_value": 50.04
+        },
+        {
+          "feature": "humidity_pct_chg3h",
+          "shap_value": -0.348192,
+          "feature_value": 6.5
+        }
+      ]
+    }
+  ]
+}

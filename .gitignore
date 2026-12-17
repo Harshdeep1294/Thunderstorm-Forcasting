@@ -1,0 +1,58 @@
+# ---- Python environments and caches --------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- Jupyter --------------------------------------------------------------
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ---- Local environment / secrets (never commit) ---------------------------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---- Editor and OS clutter -----------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Temporary outputs and logs ------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+~$*
+
+# ---- Large raw downloads that should not be committed ---------------------
+# Original NOAA GHCNh station files (one per year) and bulk downloads.
+*.psv
+*.psv.gz
+data/raw/ghcnh_download/
+data/raw/downloads/
+data/raw/*.zip
+data/raw/*.parquet
+# The cleaned hourly CSV that this project is built on (~16 MB) IS kept:
+!data/raw/ahmedabad_vaah_ghcnh_hourly.csv
+!data/raw/.gitkeep
+
+# Regenerable intermediate data (folder itself is kept via .gitkeep)
+data/processed/*
+!data/processed/.gitkeep
+
+# ---- Deliberately NOT ignored ---------------------------------------------
+# src/, app/, tests/, scripts/, docs/, notebooks/*.ipynb, README.md,
+# requirements*.txt, and reports/ (analysis_report.html, data_quality_report.*,
+# missing_values.csv) must stay tracked so the project can be understood.

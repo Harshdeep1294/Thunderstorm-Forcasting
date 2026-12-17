@@ -1,0 +1,1194 @@
+{
+  "logistic_regression": {
+    "thresholds": {
+      "max_f1": {
+        "val_threshold": 0.973819,
+        "selection_criterion": "max_f1",
+        "test_metrics": {
+          "precision": 0.6627,
+          "recall": 0.5528,
+          "f1": 0.6027,
+          "pr_auc": 0.5319,
+          "false_alarms": 56,
+          "missed_events": 89,
+          "true_positives": 110,
+          "true_negatives": 11969,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.6538,
+            "recall": 0.5152,
+            "f1": 0.5763,
+            "pr_auc": 0.5647,
+            "false_alarms": 9,
+            "missed_events": 16,
+            "true_positives": 17,
+            "true_negatives": 3083,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6691,
+            "recall": 0.5671,
+            "f1": 0.6139,
+            "pr_auc": 0.5331,
+            "false_alarms": 46,
+            "missed_events": 71,
+            "true_positives": 93,
+            "true_negatives": 4881,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": 0.252,
+            "false_alarms": 1,
+            "missed_events": 2,
+            "true_positives": 0,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.625,
+            "recall": 0.5495,
+            "f1": 0.5848,
+            "pr_auc": 0.5313,
+            "false_alarms": 30,
+            "missed_events": 41,
+            "true_positives": 50,
+            "true_negatives": 6213,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6977,
+            "recall": 0.5556,
+            "f1": 0.6186,
+            "pr_auc": 0.5521,
+            "false_alarms": 26,
+            "missed_events": 48,
+            "true_positives": 60,
+            "true_negatives": 5756,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "recall_ge70": {
+        "val_threshold": 0.652502,
+        "selection_criterion": "recall_ge70",
+        "test_metrics": {
+          "precision": 0.2801,
+          "recall": 0.7487,
+          "f1": 0.4077,
+          "pr_auc": 0.5319,
+          "false_alarms": 383,
+          "missed_events": 50,
+          "true_positives": 149,
+          "true_negatives": 11642,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.2222,
+            "recall": 0.7273,
+            "f1": 0.3404,
+            "pr_auc": 0.5647,
+            "false_alarms": 84,
+            "missed_events": 9,
+            "true_positives": 24,
+            "true_negatives": 3008,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.2988,
+            "recall": 0.7561,
+            "f1": 0.4283,
+            "pr_auc": 0.5331,
+            "false_alarms": 291,
+            "missed_events": 40,
+            "true_positives": 124,
+            "true_negatives": 4636,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.1111,
+            "recall": 0.5,
+            "f1": 0.1818,
+            "pr_auc": 0.252,
+            "false_alarms": 8,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1344,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.1921,
+            "recall": 0.7473,
+            "f1": 0.3056,
+            "pr_auc": 0.5313,
+            "false_alarms": 286,
+            "missed_events": 23,
+            "true_positives": 68,
+            "true_negatives": 5957,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.4551,
+            "recall": 0.75,
+            "f1": 0.5664,
+            "pr_auc": 0.5521,
+            "false_alarms": 97,
+            "missed_events": 27,
+            "true_positives": 81,
+            "true_negatives": 5685,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "precision_ge50": {
+        "val_threshold": 0.950043,
+        "selection_criterion": "precision_ge50",
+        "test_metrics": {
+          "precision": 0.6526,
+          "recall": 0.6231,
+          "f1": 0.6375,
+          "pr_auc": 0.5319,
+          "false_alarms": 66,
+          "missed_events": 75,
+          "true_positives": 124,
+          "true_negatives": 11959,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.625,
+            "recall": 0.6061,
+            "f1": 0.6154,
+            "pr_auc": 0.5647,
+            "false_alarms": 12,
+            "missed_events": 13,
+            "true_positives": 20,
+            "true_negatives": 3080,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6603,
+            "recall": 0.628,
+            "f1": 0.6438,
+            "pr_auc": 0.5331,
+            "false_alarms": 53,
+            "missed_events": 61,
+            "true_positives": 103,
+            "true_negatives": 4874,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "pr_auc": 0.252,
+            "false_alarms": 1,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.6,
+            "recall": 0.5934,
+            "f1": 0.5967,
+            "pr_auc": 0.5313,
+            "false_alarms": 36,
+            "missed_events": 37,
+            "true_positives": 54,
+            "true_negatives": 6207,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.7,
+            "recall": 0.6481,
+            "f1": 0.6731,
+            "pr_auc": 0.5521,
+            "false_alarms": 30,
+            "missed_events": 38,
+            "true_positives": 70,
+            "true_negatives": 5752,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      }
+    }
+  },
+  "random_forest": {
+    "thresholds": {
+      "max_f1": {
+        "val_threshold": 0.50134,
+        "selection_criterion": "max_f1",
+        "test_metrics": {
+          "precision": 0.665,
+          "recall": 0.6583,
+          "f1": 0.6616,
+          "pr_auc": 0.5431,
+          "false_alarms": 66,
+          "missed_events": 68,
+          "true_positives": 131,
+          "true_negatives": 11959,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "pr_auc": 0.6499,
+            "false_alarms": 11,
+            "missed_events": 11,
+            "true_positives": 22,
+            "true_negatives": 3081,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6667,
+            "recall": 0.6585,
+            "f1": 0.6626,
+            "pr_auc": 0.5302,
+            "false_alarms": 54,
+            "missed_events": 56,
+            "true_positives": 108,
+            "true_negatives": 4873,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "pr_auc": 0.2507,
+            "false_alarms": 1,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.6292,
+            "recall": 0.6154,
+            "f1": 0.6222,
+            "pr_auc": 0.5375,
+            "false_alarms": 33,
+            "missed_events": 35,
+            "true_positives": 56,
+            "true_negatives": 6210,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6944,
+            "recall": 0.6944,
+            "f1": 0.6944,
+            "pr_auc": 0.5484,
+            "false_alarms": 33,
+            "missed_events": 33,
+            "true_positives": 75,
+            "true_negatives": 5749,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "recall_ge70": {
+        "val_threshold": 0.133855,
+        "selection_criterion": "recall_ge70",
+        "test_metrics": {
+          "precision": 0.2386,
+          "recall": 0.7638,
+          "f1": 0.3636,
+          "pr_auc": 0.5431,
+          "false_alarms": 485,
+          "missed_events": 47,
+          "true_positives": 152,
+          "true_negatives": 11540,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 3,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2651,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.1534,
+            "recall": 0.8182,
+            "f1": 0.2584,
+            "pr_auc": 0.6499,
+            "false_alarms": 149,
+            "missed_events": 6,
+            "true_positives": 27,
+            "true_negatives": 2943,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.2768,
+            "recall": 0.7561,
+            "f1": 0.4052,
+            "pr_auc": 0.5302,
+            "false_alarms": 324,
+            "missed_events": 40,
+            "true_positives": 124,
+            "true_negatives": 4603,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.1,
+            "recall": 0.5,
+            "f1": 0.1667,
+            "pr_auc": 0.2507,
+            "false_alarms": 9,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1343,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.2096,
+            "recall": 0.7692,
+            "f1": 0.3294,
+            "pr_auc": 0.5375,
+            "false_alarms": 264,
+            "missed_events": 21,
+            "true_positives": 70,
+            "true_negatives": 5979,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.2706,
+            "recall": 0.7593,
+            "f1": 0.399,
+            "pr_auc": 0.5484,
+            "false_alarms": 221,
+            "missed_events": 26,
+            "true_positives": 82,
+            "true_negatives": 5561,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "precision_ge50": {
+        "val_threshold": 0.312375,
+        "selection_criterion": "precision_ge50",
+        "test_metrics": {
+          "precision": 0.6291,
+          "recall": 0.6734,
+          "f1": 0.6505,
+          "pr_auc": 0.5431,
+          "false_alarms": 79,
+          "missed_events": 65,
+          "true_positives": 134,
+          "true_negatives": 11946,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.6154,
+            "recall": 0.7273,
+            "f1": 0.6667,
+            "pr_auc": 0.6499,
+            "false_alarms": 15,
+            "missed_events": 9,
+            "true_positives": 24,
+            "true_negatives": 3077,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6337,
+            "recall": 0.6646,
+            "f1": 0.6488,
+            "pr_auc": 0.5302,
+            "false_alarms": 63,
+            "missed_events": 55,
+            "true_positives": 109,
+            "true_negatives": 4864,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "pr_auc": 0.2507,
+            "false_alarms": 1,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.5979,
+            "recall": 0.6374,
+            "f1": 0.617,
+            "pr_auc": 0.5375,
+            "false_alarms": 39,
+            "missed_events": 33,
+            "true_positives": 58,
+            "true_negatives": 6204,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6552,
+            "recall": 0.7037,
+            "f1": 0.6786,
+            "pr_auc": 0.5484,
+            "false_alarms": 40,
+            "missed_events": 32,
+            "true_positives": 76,
+            "true_negatives": 5742,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      }
+    }
+  },
+  "svm_linear": {
+    "thresholds": {
+      "max_f1": {
+        "val_threshold": 0.217044,
+        "selection_criterion": "max_f1",
+        "test_metrics": {
+          "precision": 0.6407,
+          "recall": 0.5377,
+          "f1": 0.5847,
+          "pr_auc": 0.5223,
+          "false_alarms": 60,
+          "missed_events": 92,
+          "true_positives": 107,
+          "true_negatives": 11965,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.6154,
+            "recall": 0.4848,
+            "f1": 0.5424,
+            "pr_auc": 0.5568,
+            "false_alarms": 10,
+            "missed_events": 17,
+            "true_positives": 16,
+            "true_negatives": 3082,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6454,
+            "recall": 0.5549,
+            "f1": 0.5967,
+            "pr_auc": 0.5242,
+            "false_alarms": 50,
+            "missed_events": 73,
+            "true_positives": 91,
+            "true_negatives": 4877,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": 0.2517,
+            "false_alarms": 0,
+            "missed_events": 2,
+            "true_positives": 0,
+            "true_negatives": 1352,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.5952,
+            "recall": 0.5495,
+            "f1": 0.5714,
+            "pr_auc": 0.513,
+            "false_alarms": 34,
+            "missed_events": 41,
+            "true_positives": 50,
+            "true_negatives": 6209,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6867,
+            "recall": 0.5278,
+            "f1": 0.5969,
+            "pr_auc": 0.5448,
+            "false_alarms": 26,
+            "missed_events": 51,
+            "true_positives": 57,
+            "true_negatives": 5756,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "recall_ge70": {
+        "val_threshold": 0.03763,
+        "selection_criterion": "recall_ge70",
+        "test_metrics": {
+          "precision": 0.3422,
+          "recall": 0.7136,
+          "f1": 0.4625,
+          "pr_auc": 0.5223,
+          "false_alarms": 273,
+          "missed_events": 57,
+          "true_positives": 142,
+          "true_negatives": 11752,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.2716,
+            "recall": 0.6667,
+            "f1": 0.386,
+            "pr_auc": 0.5568,
+            "false_alarms": 59,
+            "missed_events": 11,
+            "true_positives": 22,
+            "true_negatives": 3033,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.3606,
+            "recall": 0.7256,
+            "f1": 0.4818,
+            "pr_auc": 0.5242,
+            "false_alarms": 211,
+            "missed_events": 45,
+            "true_positives": 119,
+            "true_negatives": 4716,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333,
+            "pr_auc": 0.2517,
+            "false_alarms": 3,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1349,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.2442,
+            "recall": 0.6923,
+            "f1": 0.361,
+            "pr_auc": 0.513,
+            "false_alarms": 195,
+            "missed_events": 28,
+            "true_positives": 63,
+            "true_negatives": 6048,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.5032,
+            "recall": 0.7315,
+            "f1": 0.5962,
+            "pr_auc": 0.5448,
+            "false_alarms": 78,
+            "missed_events": 29,
+            "true_positives": 79,
+            "true_negatives": 5704,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "precision_ge50": {
+        "val_threshold": 0.194729,
+        "selection_criterion": "precision_ge50",
+        "test_metrics": {
+          "precision": 0.6271,
+          "recall": 0.5578,
+          "f1": 0.5904,
+          "pr_auc": 0.5223,
+          "false_alarms": 66,
+          "missed_events": 88,
+          "true_positives": 111,
+          "true_negatives": 11959,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.5806,
+            "recall": 0.5455,
+            "f1": 0.5625,
+            "pr_auc": 0.5568,
+            "false_alarms": 13,
+            "missed_events": 15,
+            "true_positives": 18,
+            "true_negatives": 3079,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6414,
+            "recall": 0.5671,
+            "f1": 0.6019,
+            "pr_auc": 0.5242,
+            "false_alarms": 52,
+            "missed_events": 71,
+            "true_positives": 93,
+            "true_negatives": 4875,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": 0.2517,
+            "false_alarms": 1,
+            "missed_events": 2,
+            "true_positives": 0,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.5652,
+            "recall": 0.5714,
+            "f1": 0.5683,
+            "pr_auc": 0.513,
+            "false_alarms": 40,
+            "missed_events": 39,
+            "true_positives": 52,
+            "true_negatives": 6203,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6941,
+            "recall": 0.5463,
+            "f1": 0.6114,
+            "pr_auc": 0.5448,
+            "false_alarms": 26,
+            "missed_events": 49,
+            "true_positives": 59,
+            "true_negatives": 5756,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      }
+    }
+  },
+  "xgboost": {
+    "thresholds": {
+      "max_f1": {
+        "val_threshold": 0.557791,
+        "selection_criterion": "max_f1",
+        "test_metrics": {
+          "precision": 0.6522,
+          "recall": 0.5276,
+          "f1": 0.5833,
+          "pr_auc": 0.5216,
+          "false_alarms": 56,
+          "missed_events": 94,
+          "true_positives": 105,
+          "true_negatives": 11969,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.5862,
+            "recall": 0.5152,
+            "f1": 0.5484,
+            "pr_auc": 0.5002,
+            "false_alarms": 12,
+            "missed_events": 16,
+            "true_positives": 17,
+            "true_negatives": 3080,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.6692,
+            "recall": 0.5305,
+            "f1": 0.5918,
+            "pr_auc": 0.5345,
+            "false_alarms": 43,
+            "missed_events": 77,
+            "true_positives": 87,
+            "true_negatives": 4884,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "pr_auc": 0.2513,
+            "false_alarms": 1,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.6301,
+            "recall": 0.5055,
+            "f1": 0.561,
+            "pr_auc": 0.5118,
+            "false_alarms": 27,
+            "missed_events": 45,
+            "true_positives": 46,
+            "true_negatives": 6216,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6705,
+            "recall": 0.5463,
+            "f1": 0.602,
+            "pr_auc": 0.5364,
+            "false_alarms": 29,
+            "missed_events": 49,
+            "true_positives": 59,
+            "true_negatives": 5753,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "recall_ge70": {
+        "val_threshold": 0.023661,
+        "selection_criterion": "recall_ge70",
+        "test_metrics": {
+          "precision": 0.2135,
+          "recall": 0.7638,
+          "f1": 0.3337,
+          "pr_auc": 0.5216,
+          "false_alarms": 560,
+          "missed_events": 47,
+          "true_positives": 152,
+          "true_negatives": 11465,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 2,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2652,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.1617,
+            "recall": 0.8182,
+            "f1": 0.27,
+            "pr_auc": 0.5002,
+            "false_alarms": 140,
+            "missed_events": 6,
+            "true_positives": 27,
+            "true_negatives": 2952,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.2371,
+            "recall": 0.7561,
+            "f1": 0.361,
+            "pr_auc": 0.5345,
+            "false_alarms": 399,
+            "missed_events": 40,
+            "true_positives": 124,
+            "true_negatives": 4528,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.05,
+            "recall": 0.5,
+            "f1": 0.0909,
+            "pr_auc": 0.2513,
+            "false_alarms": 19,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1333,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.1836,
+            "recall": 0.7363,
+            "f1": 0.2939,
+            "pr_auc": 0.5118,
+            "false_alarms": 298,
+            "missed_events": 24,
+            "true_positives": 67,
+            "true_negatives": 5945,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.245,
+            "recall": 0.787,
+            "f1": 0.3736,
+            "pr_auc": 0.5364,
+            "false_alarms": 262,
+            "missed_events": 23,
+            "true_positives": 85,
+            "true_negatives": 5520,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      },
+      "precision_ge50": {
+        "val_threshold": 0.255815,
+        "selection_criterion": "precision_ge50",
+        "test_metrics": {
+          "precision": 0.6238,
+          "recall": 0.6332,
+          "f1": 0.6284,
+          "pr_auc": 0.5216,
+          "false_alarms": 76,
+          "missed_events": 73,
+          "true_positives": 126,
+          "true_negatives": 11949,
+          "n_positive": 199,
+          "n_negative": 12025
+        },
+        "seasonal_breakdown": {
+          "Winter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "pr_auc": null,
+            "false_alarms": 0,
+            "missed_events": 0,
+            "true_positives": 0,
+            "true_negatives": 2654,
+            "n_positive": 0,
+            "n_negative": 2654,
+            "n_rows": 2654
+          },
+          "Pre-monsoon": {
+            "precision": 0.5676,
+            "recall": 0.6364,
+            "f1": 0.6,
+            "pr_auc": 0.5002,
+            "false_alarms": 16,
+            "missed_events": 12,
+            "true_positives": 21,
+            "true_negatives": 3076,
+            "n_positive": 33,
+            "n_negative": 3092,
+            "n_rows": 3125
+          },
+          "Monsoon": {
+            "precision": 0.638,
+            "recall": 0.6341,
+            "f1": 0.6361,
+            "pr_auc": 0.5345,
+            "false_alarms": 59,
+            "missed_events": 60,
+            "true_positives": 104,
+            "true_negatives": 4868,
+            "n_positive": 164,
+            "n_negative": 4927,
+            "n_rows": 5091
+          },
+          "Post-monsoon": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "pr_auc": 0.2513,
+            "false_alarms": 1,
+            "missed_events": 1,
+            "true_positives": 1,
+            "true_negatives": 1351,
+            "n_positive": 2,
+            "n_negative": 1352,
+            "n_rows": 1354
+          }
+        },
+        "yearly_breakdown": {
+          "2025": {
+            "precision": 0.5889,
+            "recall": 0.5824,
+            "f1": 0.5856,
+            "pr_auc": 0.5118,
+            "false_alarms": 37,
+            "missed_events": 38,
+            "true_positives": 53,
+            "true_negatives": 6206,
+            "n_positive": 91,
+            "n_negative": 6243,
+            "n_rows": 6334
+          },
+          "2026": {
+            "precision": 0.6518,
+            "recall": 0.6759,
+            "f1": 0.6636,
+            "pr_auc": 0.5364,
+            "false_alarms": 39,
+            "missed_events": 35,
+            "true_positives": 73,
+            "true_negatives": 5743,
+            "n_positive": 108,
+            "n_negative": 5782,
+            "n_rows": 5890
+          }
+        }
+      }
+    }
+  }
+}

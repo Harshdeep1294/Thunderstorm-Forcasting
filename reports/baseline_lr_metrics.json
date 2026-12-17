@@ -1,0 +1,117 @@
+{
+  "experiment": "Logistic Regression 1-hour-ahead baseline",
+  "dataset": "data\\processed\\ghcnh_psv_2020_2026_hourly.csv",
+  "horizon_h": 1,
+  "features": [
+    "temperature_c",
+    "dew_point_c",
+    "humidity_pct",
+    "pressure_hpa",
+    "wind_speed_kmh",
+    "wind_direction_deg",
+    "visibility_m",
+    "temperature_c_lag1h",
+    "temperature_c_chg1h",
+    "temperature_c_lag3h",
+    "temperature_c_chg3h",
+    "temperature_c_lag6h",
+    "temperature_c_chg6h",
+    "dew_point_c_lag1h",
+    "dew_point_c_chg1h",
+    "dew_point_c_lag3h",
+    "dew_point_c_chg3h",
+    "dew_point_c_lag6h",
+    "dew_point_c_chg6h",
+    "humidity_pct_lag1h",
+    "humidity_pct_chg1h",
+    "humidity_pct_lag3h",
+    "humidity_pct_chg3h",
+    "humidity_pct_lag6h",
+    "humidity_pct_chg6h",
+    "pressure_hpa_lag1h",
+    "pressure_hpa_chg1h",
+    "pressure_hpa_lag3h",
+    "pressure_hpa_chg3h",
+    "pressure_hpa_lag6h",
+    "pressure_hpa_chg6h",
+    "wind_speed_kmh_lag1h",
+    "wind_speed_kmh_chg1h",
+    "wind_speed_kmh_lag3h",
+    "wind_speed_kmh_chg3h",
+    "wind_speed_kmh_lag6h",
+    "wind_speed_kmh_chg6h",
+    "wind_direction_deg_lag1h",
+    "wind_direction_deg_chg1h",
+    "wind_direction_deg_lag3h",
+    "wind_direction_deg_chg3h",
+    "wind_direction_deg_lag6h",
+    "wind_direction_deg_chg6h",
+    "visibility_m_lag1h",
+    "visibility_m_chg1h",
+    "visibility_m_lag3h",
+    "visibility_m_chg3h",
+    "visibility_m_lag6h",
+    "visibility_m_chg6h",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "excluded_features": [
+    "precipitation_mm",
+    "wind_gust_kmh"
+  ],
+  "n_features": 53,
+  "split": {
+    "train_start": "2020-01-01",
+    "train_end": "2024-04-29",
+    "val_start": "2024-04-29",
+    "val_end": "2025-03-25",
+    "test_start": "2025-03-25",
+    "test_end": "2026-05-27"
+  },
+  "train_rows": 28991,
+  "val_rows": 6207,
+  "test_rows": 6208,
+  "class_imbalance_train_neg_pos": 88.47839506172839,
+  "class_imbalance_test_neg_pos": 67.21978021978022,
+  "test_positives": 91,
+  "test_negatives": 6117,
+  "test_metrics": {
+    "precision": 0.0552,
+    "recall": 0.8901,
+    "f1": 0.104,
+    "pr_auc": 0.2806,
+    "confusion_matrix": [
+      [
+        4731,
+        1386
+      ],
+      [
+        10,
+        81
+      ]
+    ],
+    "false_alarms": 1386,
+    "missed_events": 10
+  },
+  "naive_baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "missed_events": 91,
+    "false_alarms": 0
+  },
+  "val_metrics": {
+    "precision": 0.0468,
+    "recall": 0.8289,
+    "f1": 0.0886
+  },
+  "important_caveats": [
+    "Target is derived solely from present_weather codes (METAR TS* / WMO 95/96/99). No independent verification against lightning or IMD records yet.",
+    "Logistic Regression is a linear model \u2014 non-linear pre-storm signals may be missed.",
+    "class_weight='balanced' adjusts for imbalance but does not increase sample size.",
+    "2025-08-30 to 2025-09-02 outage rows are NaN in the target and dropped before training.",
+    "PR-AUC is a more reliable metric than accuracy/ROC-AUC for severely imbalanced targets."
+  ]
+}

@@ -1,0 +1,4 @@
+# Optional: only needed if you prefer pytest. The built-in runner
+# `python tests/run_tests.py` needs nothing beyond requirements.txt.
+-r requirements.txt
+pytest>=8,<10

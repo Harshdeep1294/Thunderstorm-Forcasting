@@ -1,0 +1,99 @@
+{
+  "shap_version": "0.54.1",
+  "model_version": "v2 (Option A + 4 issue-time thunder features)",
+  "n_features": 50,
+  "feature_names": [
+    "temperature_c",
+    "dew_point_c",
+    "humidity_pct",
+    "pressure_hpa",
+    "wind_speed_kmh",
+    "wind_direction_deg",
+    "temperature_c_lag1h",
+    "temperature_c_chg1h",
+    "temperature_c_lag3h",
+    "temperature_c_chg3h",
+    "temperature_c_lag6h",
+    "temperature_c_chg6h",
+    "dew_point_c_lag1h",
+    "dew_point_c_chg1h",
+    "dew_point_c_lag3h",
+    "dew_point_c_chg3h",
+    "dew_point_c_lag6h",
+    "dew_point_c_chg6h",
+    "humidity_pct_lag1h",
+    "humidity_pct_chg1h",
+    "humidity_pct_lag3h",
+    "humidity_pct_chg3h",
+    "humidity_pct_lag6h",
+    "humidity_pct_chg6h",
+    "pressure_hpa_lag1h",
+    "pressure_hpa_chg1h",
+    "pressure_hpa_lag3h",
+    "pressure_hpa_chg3h",
+    "pressure_hpa_lag6h",
+    "pressure_hpa_chg6h",
+    "wind_speed_kmh_lag1h",
+    "wind_speed_kmh_chg1h",
+    "wind_speed_kmh_lag3h",
+    "wind_speed_kmh_chg3h",
+    "wind_speed_kmh_lag6h",
+    "wind_speed_kmh_chg6h",
+    "wind_direction_deg_lag1h",
+    "wind_direction_deg_chg1h",
+    "wind_direction_deg_lag3h",
+    "wind_direction_deg_chg3h",
+    "wind_direction_deg_lag6h",
+    "wind_direction_deg_chg6h",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "thunder_now",
+    "thunder_lag1h",
+    "thunder_lag3h",
+    "hours_since_last_thunder"
+  ],
+  "models": {
+    "logistic_regression": {
+      "explainer": "LinearExplainer (LR)",
+      "top5_features": [
+        "month_cos",
+        "month_sin",
+        "hour_sin",
+        "hours_since_last_thunder",
+        "dew_point_c_lag6h"
+      ]
+    },
+    "random_forest": {
+      "explainer": "TreeExplainer",
+      "top5_features": [
+        "hours_since_last_thunder",
+        "thunder_now",
+        "hour_sin",
+        "pressure_hpa_lag3h",
+        "dew_point_c_lag1h"
+      ]
+    },
+    "svm_linear": {
+      "explainer": "LinearExplainer (inner LinearSVC \u2014 approx)",
+      "top5_features": [
+        "month_cos",
+        "month_sin",
+        "hours_since_last_thunder",
+        "humidity_pct_chg6h",
+        "hour_sin"
+      ]
+    },
+    "xgboost": {
+      "explainer": "TreeExplainer",
+      "top5_features": [
+        "hour_sin",
+        "hours_since_last_thunder",
+        "pressure_hpa_lag3h",
+        "pressure_hpa_lag1h",
+        "humidity_pct_chg6h"
+      ]
+    }
+  }
+}

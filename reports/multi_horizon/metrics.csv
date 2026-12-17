@@ -1,0 +1,7 @@
+horizon_hours,model,threshold_selected_on_validation,precision,recall,f1,pr_auc,false_alarms,missed_events,true_positives,true_negatives,n_positive,n_negative,train_rows,validation_rows,test_rows,train_positives,validation_positives,test_positives,model_artifact
+1,random_forest,0.289478,0.6449,0.6509,0.6479,0.528,76,74,138,14651,212,14727,34505,8673,14939,364,85,212,models/multi_horizon/1h_random_forest.joblib
+1,persistence_current_hour,,0.6449,0.6509,0.6479,,76,74,138,14651,212,14727,34505,8673,14939,364,85,212,
+3,random_forest,0.361045,0.6473,0.4006,0.4949,0.4123,79,217,145,14348,362,14427,34224,8613,14789,679,154,362,models/multi_horizon/3h_random_forest.joblib
+3,persistence_current_hour,,0.6698,0.3978,0.4991,,71,218,144,14356,362,14427,34224,8613,14789,679,154,362,
+6,random_forest,0.314027,0.5242,0.3084,0.3883,0.3903,157,388,173,13873,561,14030,33828,8534,14591,1111,245,561,models/multi_horizon/6h_random_forest.joblib
+6,persistence_current_hour,,0.7116,0.2727,0.3943,,62,408,153,13968,561,14030,33828,8534,14591,1111,245,561,

@@ -1,0 +1,363 @@
+{
+  "data_source": "NOAA NCEI GHCNh station INMU0020507 (AHMEDBABAD INDIA), hourly aggregate of METAR obs, times in IST",
+  "is_synthetic": false,
+  "overview": {
+    "rows": 58317,
+    "columns": 13,
+    "start": "2019-01-01 05:00:00",
+    "end": "2026-10-11 09:00:00",
+    "span_days": 2840.2,
+    "years_covered": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "column_mapping": {
+    "timestamp": "timestamp",
+    "temperature_c": "temperature_c",
+    "dew_point_c": "dew_point_c",
+    "humidity_pct": "humidity_pct",
+    "pressure_hpa": "pressure_hpa",
+    "wind_speed_kmh": "wind_speed_kmh",
+    "wind_direction_deg": "wind_direction_deg",
+    "wind_gust_kmh": "wind_gust_kmh",
+    "precipitation_mm": "precipitation_mm",
+    "visibility_m": "visibility_m",
+    "present_weather": "present_weather"
+  },
+  "unparseable_timestamps_dropped": 0,
+  "duplicates": {
+    "duplicate_timestamps": 0,
+    "fully_duplicated_rows": 0
+  },
+  "interval": {
+    "expected_step": "0 days 01:00:00",
+    "step_counts": {
+      "0 days 01:00:00": 57763,
+      "0 days 03:00:00": 300,
+      "0 days 02:00:00": 225,
+      "0 days 06:00:00": 6,
+      "0 days 05:00:00": 6,
+      "0 days 04:00:00": 4,
+      "0 days 08:00:00": 4,
+      "0 days 07:00:00": 3
+    },
+    "missing_steps_total": 9848,
+    "pct_on_expected_step": 99.05
+  },
+  "largest_gaps": {
+    "gap_starts_after": {
+      "0": "2020-01-01 05:00:00",
+      "1": "2025-08-30 05:00:00",
+      "2": "2021-02-19 17:00:00",
+      "3": "2019-03-13 14:00:00",
+      "4": "2023-03-03 03:00:00",
+      "5": "2023-09-19 19:00:00",
+      "6": "2024-09-13 17:00:00",
+      "7": "2026-03-27 08:00:00",
+      "8": "2025-02-28 17:00:00",
+      "9": "2026-03-26 23:00:00"
+    },
+    "gap_ends_at": {
+      "0": "2021-01-01 05:00:00",
+      "1": "2025-09-02 20:00:00",
+      "2": "2021-02-20 20:00:00",
+      "3": "2019-03-13 23:00:00",
+      "4": "2023-03-03 12:00:00",
+      "5": "2023-09-20 03:00:00",
+      "6": "2024-09-14 01:00:00",
+      "7": "2026-03-27 16:00:00",
+      "8": "2025-03-01 01:00:00",
+      "9": "2026-03-27 06:00:00"
+    },
+    "gap_length": {
+      "0": "366 days 00:00:00",
+      "1": "3 days 15:00:00",
+      "2": "1 days 03:00:00",
+      "3": "0 days 09:00:00",
+      "4": "0 days 09:00:00",
+      "5": "0 days 08:00:00",
+      "6": "0 days 08:00:00",
+      "7": "0 days 08:00:00",
+      "8": "0 days 08:00:00",
+      "9": "0 days 07:00:00"
+    },
+    "missing_steps": {
+      "0": 8783,
+      "1": 86,
+      "2": 26,
+      "3": 8,
+      "4": 8,
+      "5": 7,
+      "6": 7,
+      "7": 7,
+      "8": 7,
+      "9": 6
+    }
+  },
+  "missing": {
+    "missing_count": {
+      "precipitation_mm": 57773,
+      "wind_gust_kmh": 56746,
+      "present_weather": 4625,
+      "wind_direction_deg": 4435,
+      "visibility_m": 3586,
+      "wind_speed_kmh": 24,
+      "temperature_c": 1,
+      "humidity_pct": 2,
+      "dew_point_c": 2,
+      "pressure_hpa": 2,
+      "obs_count": 0
+    },
+    "missing_pct": {
+      "precipitation_mm": 99.07,
+      "wind_gust_kmh": 97.31,
+      "present_weather": 7.93,
+      "wind_direction_deg": 7.6,
+      "visibility_m": 6.15,
+      "wind_speed_kmh": 0.04,
+      "temperature_c": 0.0,
+      "humidity_pct": 0.0,
+      "dew_point_c": 0.0,
+      "pressure_hpa": 0.0,
+      "obs_count": 0.0
+    },
+    "non_missing": {
+      "precipitation_mm": 544,
+      "wind_gust_kmh": 1571,
+      "present_weather": 53692,
+      "wind_direction_deg": 53882,
+      "visibility_m": 54731,
+      "wind_speed_kmh": 58293,
+      "temperature_c": 58316,
+      "humidity_pct": 58315,
+      "dew_point_c": 58315,
+      "pressure_hpa": 58315,
+      "obs_count": 58317
+    }
+  },
+  "range_check": {
+    "variable": {
+      "0": "temperature_c",
+      "1": "dew_point_c",
+      "2": "humidity_pct",
+      "3": "pressure_hpa",
+      "4": "wind_speed_kmh",
+      "5": "wind_direction_deg",
+      "6": "wind_gust_kmh",
+      "7": "precipitation_mm",
+      "8": "visibility_m"
+    },
+    "plausible_min": {
+      "0": -5,
+      "1": -20,
+      "2": 0,
+      "3": 850,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "plausible_max": {
+      "0": 55,
+      "1": 40,
+      "2": 100,
+      "3": 1100,
+      "4": 250,
+      "5": 360,
+      "6": 300,
+      "7": 300,
+      "8": 100000
+    },
+    "observed_min": {
+      "0": 7.0,
+      "1": -9.5,
+      "2": 5.5,
+      "3": 985.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 18.36,
+      "7": 0.0,
+      "8": 0.0
+    },
+    "observed_max": {
+      "0": 48.0,
+      "1": 30.0,
+      "2": 100.0,
+      "3": 1025.5,
+      "4": 64.8,
+      "5": 360.0,
+      "6": 74.16,
+      "7": 0.0,
+      "8": 10000.0
+    },
+    "outside_range": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    }
+  },
+  "summary_stats": {
+    "count": {
+      "temperature_c": 58316.0,
+      "dew_point_c": 58315.0,
+      "humidity_pct": 58315.0,
+      "pressure_hpa": 58315.0,
+      "wind_speed_kmh": 58293.0,
+      "wind_direction_deg": 53882.0,
+      "wind_gust_kmh": 1571.0,
+      "precipitation_mm": 544.0,
+      "visibility_m": 54731.0
+    },
+    "mean": {
+      "temperature_c": 27.75,
+      "dew_point_c": 17.08,
+      "humidity_pct": 57.47,
+      "pressure_hpa": 1008.02,
+      "wind_speed_kmh": 8.9,
+      "wind_direction_deg": 195.7,
+      "wind_gust_kmh": 36.48,
+      "precipitation_mm": 0.0,
+      "visibility_m": 3646.44
+    },
+    "std": {
+      "temperature_c": 6.07,
+      "dew_point_c": 7.15,
+      "humidity_pct": 22.53,
+      "pressure_hpa": 5.63,
+      "wind_speed_kmh": 5.48,
+      "wind_direction_deg": 107.24,
+      "wind_gust_kmh": 6.57,
+      "precipitation_mm": 0.0,
+      "visibility_m": 1100.85
+    },
+    "min": {
+      "temperature_c": 7.0,
+      "dew_point_c": -9.5,
+      "humidity_pct": 5.5,
+      "pressure_hpa": 985.0,
+      "wind_speed_kmh": 0.0,
+      "wind_direction_deg": 0.0,
+      "wind_gust_kmh": 18.36,
+      "precipitation_mm": 0.0,
+      "visibility_m": 0.0
+    },
+    "25%": {
+      "temperature_c": 24.5,
+      "dew_point_c": 11.1,
+      "humidity_pct": 39.5,
+      "pressure_hpa": 1003.5,
+      "wind_speed_kmh": 5.4,
+      "wind_direction_deg": 80.0,
+      "wind_gust_kmh": 31.68,
+      "precipitation_mm": 0.0,
+      "visibility_m": 3000.0
+    },
+    "50%": {
+      "temperature_c": 28.0,
+      "dew_point_c": 17.5,
+      "humidity_pct": 59.0,
+      "pressure_hpa": 1008.0,
+      "wind_speed_kmh": 8.46,
+      "wind_direction_deg": 220.0,
+      "wind_gust_kmh": 37.08,
+      "precipitation_mm": 0.0,
+      "visibility_m": 4000.0
+    },
+    "75%": {
+      "temperature_c": 31.5,
+      "dew_point_c": 23.8,
+      "humidity_pct": 75.5,
+      "pressure_hpa": 1013.0,
+      "wind_speed_kmh": 12.06,
+      "wind_direction_deg": 270.0,
+      "wind_gust_kmh": 37.08,
+      "precipitation_mm": 0.0,
+      "visibility_m": 4000.0
+    },
+    "max": {
+      "temperature_c": 48.0,
+      "dew_point_c": 30.0,
+      "humidity_pct": 100.0,
+      "pressure_hpa": 1025.5,
+      "wind_speed_kmh": 64.8,
+      "wind_direction_deg": 360.0,
+      "wind_gust_kmh": 74.16,
+      "precipitation_mm": 0.0,
+      "visibility_m": 10000.0
+    }
+  },
+  "thunder_coded_hours_candidate": 640,
+  "coverage_by_year": {
+    "hours_with_data": {
+      "2019": 8545,
+      "2020": 6,
+      "2021": 8592,
+      "2022": 8726,
+      "2023": 8711,
+      "2024": 8717,
+      "2025": 8363,
+      "2026": 6657
+    },
+    "possible_hours": {
+      "2019": 8760,
+      "2020": 8784,
+      "2021": 8760,
+      "2022": 8760,
+      "2023": 8760,
+      "2024": 8784,
+      "2025": 8760,
+      "2026": 6802
+    },
+    "coverage_pct": {
+      "2019": 97.5,
+      "2020": 0.1,
+      "2021": 98.1,
+      "2022": 99.6,
+      "2023": 99.4,
+      "2024": 99.2,
+      "2025": 95.5,
+      "2026": 97.9
+    },
+    "raw_rows": {
+      "2019": 8545,
+      "2020": 6,
+      "2021": 8592,
+      "2022": 8726,
+      "2023": 8711,
+      "2024": 8717,
+      "2025": 8363,
+      "2026": 6657
+    }
+  },
+  "label_readiness": {
+    "labelled_hours": {
+      "1": 58316,
+      "3": 57488,
+      "6": 56718
+    },
+    "positive_hours": {
+      "1": 640,
+      "3": 1157,
+      "6": 1857
+    },
+    "positive_rate_pct": {
+      "1": 1.1,
+      "3": 2.01,
+      "6": 3.27
+    }
+  }
+}

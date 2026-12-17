@@ -1,0 +1,42 @@
+{
+  "model_version": "v2",
+  "n_features": 50,
+  "random_state": 42,
+  "forecast_horizon": "1h ahead (t + 1h)",
+  "library_versions": {
+    "python": "3.14.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1"
+  },
+  "research_disclaimer": "Research prototype only \u2014 evaluated on historical NOAA GHCNh observations for station INMU0020507 (Ahmedabad Airport, VAAH). Positive hits predict thunderstorm occurrence in the next hour (t+1h) using METAR TS* labels not yet independently validated against IMD or lightning network data. NOT operationally validated.",
+  "models": {
+    "logistic_regression": {
+      "joblib": "models\\v2_logistic_regression.joblib",
+      "metadata": "models\\v2_logistic_regression_metadata.json",
+      "size_bytes": 2635,
+      "max_abs_diff_vs_csv": 0.0
+    },
+    "random_forest": {
+      "joblib": "models\\v2_random_forest.joblib",
+      "metadata": "models\\v2_random_forest_metadata.json",
+      "size_bytes": 3105288,
+      "max_abs_diff_vs_csv": 0.0
+    },
+    "svm_linear": {
+      "joblib": "models\\v2_svm_linear.joblib",
+      "metadata": "models\\v2_svm_linear_metadata.json",
+      "size_bytes": 5218,
+      "max_abs_diff_vs_csv": 0.0
+    },
+    "xgboost": {
+      "joblib": "models\\v2_xgboost.joblib",
+      "metadata": "models\\v2_xgboost_metadata.json",
+      "size_bytes": 324400,
+      "max_abs_diff_vs_csv": 0.0
+    }
+  }
+}

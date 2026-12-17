@@ -1,0 +1,12 @@
+,missing_count,missing_pct,non_missing
+precipitation_mm,57773,99.07,544
+wind_gust_kmh,56746,97.31,1571
+present_weather,4625,7.93,53692
+wind_direction_deg,4435,7.6,53882
+visibility_m,3586,6.15,54731
+wind_speed_kmh,24,0.04,58293
+temperature_c,1,0.0,58316
+humidity_pct,2,0.0,58315
+dew_point_c,2,0.0,58315
+pressure_hpa,2,0.0,58315
+obs_count,0,0.0,58317

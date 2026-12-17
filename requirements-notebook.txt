@@ -1,0 +1,4 @@
+# Optional: only needed to open/re-run notebooks/01_data_analysis.ipynb.
+# (Previously part of requirements.txt; split out because it is a large install.)
+-r requirements.txt
+jupyter>=1.0

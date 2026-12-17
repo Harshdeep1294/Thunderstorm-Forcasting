@@ -1,0 +1,157 @@
+{
+  "model": "random_forest",
+  "model_version": "v2 (50 features: Option A + 4 issue-time thunder)",
+  "explainer_type": "TreeExplainer",
+  "examples": [
+    {
+      "example_type": "correct_hit",
+      "timestamp": "2025-05-05T19:00:00.000000",
+      "true_label": 1,
+      "predicted_label": 1,
+      "predicted_prob": 0.9543,
+      "threshold_used": 0.5013,
+      "top8_shap_contributions": [
+        {
+          "feature": "thunder_now",
+          "shap_value": 0.342752,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "hours_since_last_thunder",
+          "shap_value": 0.287292,
+          "feature_value": 0.0
+        },
+        {
+          "feature": "temperature_c_chg3h",
+          "shap_value": 0.03944,
+          "feature_value": -10.5
+        },
+        {
+          "feature": "temperature_c_chg1h",
+          "shap_value": 0.03087,
+          "feature_value": -8.0
+        },
+        {
+          "feature": "hour_sin",
+          "shap_value": 0.01696,
+          "feature_value": -0.9659
+        },
+        {
+          "feature": "humidity_pct_chg3h",
+          "shap_value": 0.015914,
+          "feature_value": 31.5
+        },
+        {
+          "feature": "wind_speed_kmh",
+          "shap_value": 0.015579,
+          "feature_value": 32.4
+        },
+        {
+          "feature": "pressure_hpa_lag3h",
+          "shap_value": 0.012051,
+          "feature_value": 1001.5
+        }
+      ]
+    },
+    {
+      "example_type": "false_alarm",
+      "timestamp": "2025-05-06T01:00:00.000000",
+      "true_label": 0,
+      "predicted_label": 1,
+      "predicted_prob": 0.7733,
+      "threshold_used": 0.5013,
+      "top8_shap_contributions": [
+        {
+          "feature": "thunder_now",
+          "shap_value": 0.340306,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "hours_since_last_thunder",
+          "shap_value": 0.303388,
+          "feature_value": 0.0
+        },
+        {
+          "feature": "thunder_lag1h",
+          "shap_value": 0.059662,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "temperature_c_chg1h",
+          "shap_value": 0.009562,
+          "feature_value": -0.5
+        },
+        {
+          "feature": "hour_sin",
+          "shap_value": -0.007637,
+          "feature_value": 0.2588
+        },
+        {
+          "feature": "thunder_lag3h",
+          "shap_value": 0.007034,
+          "feature_value": 1.0
+        },
+        {
+          "feature": "temperature_c_chg3h",
+          "shap_value": 0.006807,
+          "feature_value": -2.5
+        },
+        {
+          "feature": "humidity_pct_chg3h",
+          "shap_value": 0.005902,
+          "feature_value": 9.0
+        }
+      ]
+    },
+    {
+      "example_type": "missed_event",
+      "timestamp": "2025-05-05T18:00:00.000000",
+      "true_label": 1,
+      "predicted_label": 0,
+      "predicted_prob": 0.3467,
+      "threshold_used": 0.5013,
+      "top8_shap_contributions": [
+        {
+          "feature": "temperature_c_chg1h",
+          "shap_value": 0.063122,
+          "feature_value": -5.0
+        },
+        {
+          "feature": "hour_sin",
+          "shap_value": 0.021898,
+          "feature_value": -1.0
+        },
+        {
+          "feature": "wind_speed_kmh",
+          "shap_value": 0.01963,
+          "feature_value": 55.44
+        },
+        {
+          "feature": "wind_direction_deg",
+          "shap_value": 0.018302,
+          "feature_value": 150.0
+        },
+        {
+          "feature": "wind_speed_kmh_chg6h",
+          "shap_value": 0.018064,
+          "feature_value": 41.58
+        },
+        {
+          "feature": "pressure_hpa_chg6h",
+          "shap_value": 0.016383,
+          "feature_value": -4.5
+        },
+        {
+          "feature": "wind_speed_kmh_chg3h",
+          "shap_value": 0.014498,
+          "feature_value": 34.02
+        },
+        {
+          "feature": "wind_speed_kmh_chg1h",
+          "shap_value": 0.014447,
+          "feature_value": 50.04
+        }
+      ]
+    }
+  ]
+}
