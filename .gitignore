@@ -50,6 +50,7 @@ data/raw/*.parquet
 
 # Regenerable intermediate data (folder itself is kept via .gitkeep)
 data/processed/*
+!data/processed/ghcnh_psv_2020_2026_hourly.csv
 !data/processed/.gitkeep
 
 # ---- Deliberately NOT ignored ---------------------------------------------
